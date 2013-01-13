@@ -1,1 +1,1 @@
-* [Download Amdroid app](https://play.google.com/store/apps/details?id=org.wkentaur.etwiktionary)
+* [Download Android app](https://play.google.com/store/apps/details?id=org.wkentaur.etwiktionary)
