@@ -1,1 +1,1 @@
-Welcome to the etwiktionary wiki!
+* [Download Amdroid app](https://play.google.com/store/apps/details?id=org.wkentaur.etwiktionary)
